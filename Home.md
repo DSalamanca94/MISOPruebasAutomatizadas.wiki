@@ -1,0 +1,35 @@
+Welcome to the MISOPruebasAutomatizadas wiki!
+  <table>
+    <thead>
+      <tr>
+        <th>Pros</th>
+        <th>Contra</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Se maneja nativamente el patrón Given, When, Then, lo que permite interactuar más fácilmente con los interesados que no son técnicos.</td>
+        <td>Las ejecuciones de las pruebas dependen mucho del tiempo de respuesta del entorno de pruebas, lo cual puede hacer que las pruebas se comporten como Flaky Test.</td>
+      </tr>
+      <tr>
+        <td>El patrón de PageObjet se puede implementar mediante un archivo js.</td>
+        <td>Se distribuyen las pruebas en dos archivos, el “.feature” y el de los steps.js.</td>
+      </tr>
+      <tr>
+        <td>Dá información de los errores en screenshots y logs.</td>
+        <td>No es posible ejecutar solamente una prueba dado su nombre, por lo que hay que estar moviendo los archivos .feature de carpeta.</td>
+      </tr>
+      <tr>
+        <td>Permite probar en diferentes navegadores.</td>
+        <td>No se permite ejecutar toda lo suite de pruebas en una ejecución.</td>
+      </tr>
+      <tr>
+        <td>Mantenimiento de las pruebas en formato Given, When, Then más sencillo.</td>
+        <td>La velocidad de ejecución de las pruebas es lenta.</td>
+      </tr>
+      <tr>
+        <td>La herramienta es multiplataforma, permite la ejecución sobre web como móvil.</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
