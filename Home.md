@@ -35,3 +35,44 @@
       </tr>
     </tbody>
   </table>
+
+
+### Herramienta: Cypress
+  <table>
+    <thead>
+      <tr>
+        <th>Pros</th>
+        <th>Contra</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Controla mejor los tiempos en la respuestas de carga de las ventanas, lo que permite tener pruebas más estables.</td>
+        <td>No maneja nativamente el patrón Given, When, Then.</td>
+      </tr>
+      <tr>
+        <td>Maneja nativamente el patrón PageObject.</td>
+        <td>El código no es tan fácil de presentar con los stakeholders si estos no tienen conocimiento técnico en pruebas.</td>
+      </tr>
+      <tr>
+        <td>Permite evaluar los resultados mediante videos.</td>
+        <td>Necesita un buen nivel de conocimiento de Javascript para su uso por lo cual la curva de aprendizaje puede ser más prolongada.</td>
+      </tr>
+      <tr>
+        <td>La velocidad de ejecución de las pruebas es rápida.</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Da más información de donde puede estar los errores.</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Tiene una interfaz gráfica que facilita la gestión las pruebas.</td>
+        <td></td>
+      </tr>
+      <tr>
+        <td>Permite probar en diferentes navegadores.</td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
